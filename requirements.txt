@@ -1,0 +1,6 @@
+# NovaMart Data Warehouse Pipeline dependencies
+# (Exact resolved versions will be re-verified when installing in the venv in Step 3)
+Faker==30.8.2
+mysql-connector-python==9.1.0
+pandas==2.2.2
+python-dotenv==1.1.1
